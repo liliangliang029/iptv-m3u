@@ -1,0 +1,957 @@
+{
+ "updated": "2026-12-26",
+ "sources": [
+  {
+   "repo": "Metruee/IPTV4self",
+   "url": "https://github.com/Metruee/IPTV4self",
+   "raw": "https://raw.githubusercontent.com/Metruee/IPTV4self/main/output/cn.m3u",
+   "pushed_at": "2026-12-25",
+   "note": "每日自动收集+实测优选，本次主力源"
+  },
+  {
+   "repo": "peterHchina/iptv",
+   "url": "https://github.com/peterHchina/iptv",
+   "raw": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+   "pushed_at": "2026-12-26",
+   "note": "央视+卫视+地方+影视；虎牙一起看 https://peterhchina.github.io/iptv/huyayqk.m3u"
+  },
+  {
+   "repo": "vbskycn/iptv",
+   "url": "https://github.com/vbskycn/iptv",
+   "raw": "https://live.zbds.top/tv/iptv4.m3u",
+   "pushed_at": "2026-12-26",
+   "note": "原精选来源，轮播房间号出处"
+  },
+  {
+   "repo": "suxuang/myIPTV",
+   "url": "https://github.com/suxuang/myIPTV",
+   "raw": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+   "pushed_at": "2026-12-10",
+   "note": "含APTV手机专享.m3u、陕西频道分组、凤凰源"
+  },
+  {
+   "repo": "fanmingming/live",
+   "url": "https://github.com/fanmingming/live",
+   "raw": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+   "pushed_at": "2026-12-26",
+   "note": "台标与频道清单"
+  },
+  {
+   "repo": "YueChan/Live",
+   "url": "https://github.com/YueChan/Live",
+   "raw": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+   "pushed_at": "2026-12-22",
+   "note": ""
+  },
+  {
+   "repo": "271611347/iptv-merged",
+   "url": "https://github.com/271611347/iptv-merged",
+   "raw": "https://raw.githubusercontent.com/271611347/iptv-merged/main/merged.m3u",
+   "pushed_at": "2026-12-26",
+   "note": "每6小时自动合并公开列表"
+  },
+  {
+   "repo": "YanG-1989/m3u",
+   "url": "https://github.com/YanG-1989/m3u",
+   "raw": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+   "pushed_at": "2026-09-18",
+   "note": "含Migu.m3u咪咕源"
+  },
+  {
+   "repo": "zuohuadong/shaanxiunicom-iptv",
+   "url": "https://github.com/zuohuadong/shaanxiunicom-iptv",
+   "raw": "https://raw.githubusercontent.com/zuohuadong/shaanxiunicom-iptv/main/shanxiunicom.m3u",
+   "pushed_at": "2024-05-06",
+   "note": "陕西联通IPTV源(wasu.tv)，本机未通、联通内网可能可用；iptv.m3u含西安台/陕西地方台"
+  },
+  {
+   "repo": "iptv-org/iptv",
+   "url": "https://github.com/iptv-org/iptv",
+   "raw": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+   "pushed_at": "持续更新",
+   "note": ""
+  }
+ ],
+ "channels": [
+  {
+   "group": "央视",
+   "name": "CCTV1综合",
+   "url": "http://173.208.212.130:8181/1080p/cctv1.m3u8",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV1综合·备选",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+   "status": "实测通过(备选)",
+   "res": "1280x720",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV2财经",
+   "url": "http://173.208.212.130:8181/1080p/cctv2.m3u8",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV3综艺",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv3.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV4中文国际",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv4.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV5体育",
+   "url": "http://107.150.60.122/live/cctv5hd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV6电影",
+   "url": "http://sagrad.org:8181/3m1080p/cctv6.m3u8",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV7国防军事",
+   "url": "http://173.208.212.130:8181/1080p/cctv7.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV8电视剧",
+   "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV9纪录",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV10科教",
+   "url": "http://173.208.212.130:8181/1080p/cctv10.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV11戏曲",
+   "url": "http://173.208.212.130:8181/1080p/cctv11.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV12社会与法",
+   "url": "http://101.35.240.114:88/live.php?id=CCTV12",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV13新闻",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV14少儿",
+   "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV15音乐",
+   "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV16奥林匹克",
+   "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV17农业农村",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv17.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV5+体育赛事",
+   "url": "http://101.35.240.114:88/live.php?id=CCTV5p",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV4K（标称4K·实测1080p）",
+   "url": "http://198.204.228.26/live/cctv4k.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV8K（标称8K·实测1080p）",
+   "url": "http://192.151.150.154/live/cctv8k.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV怀旧剧场",
+   "url": "http://204.12.221.218:8181/3m1080p/hjjc.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV第一剧场",
+   "url": "http://204.12.221.218:8181/3m1080p/dyjc.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV风云剧场",
+   "url": "http://204.12.221.218:8181/3m1080p/fyjc.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "湖南卫视",
+   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "卫视",
+   "name": "湖南卫视·备选",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/hnws4k.m3u8?auth=testpub",
+   "status": "实测通过(备选)",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "卫视",
+   "name": "浙江卫视4K",
+   "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+   "status": "实测通过",
+   "res": "3840x2160",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "浙江卫视·备选",
+   "url": "http://101.35.240.114:88/live.php?id=浙江卫视",
+   "status": "实测通过(备选)",
+   "res": "3840x2160",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "卫视",
+   "name": "东方卫视",
+   "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "卫视",
+   "name": "江苏卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "北京卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/bjws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "广东卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/gdwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "深圳卫视4K",
+   "url": "http://101.35.240.114:88/live.php?id=深圳卫视4K",
+   "status": "实测通过",
+   "res": "3840x2160",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "卫视",
+   "name": "安徽卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "山东卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/sdws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "河南卫视",
+   "url": "http://107.150.60.122/live/hawshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "卫视",
+   "name": "四川卫视",
+   "url": "http://107.150.60.122/live/scws4k.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "卫视",
+   "name": "湖北卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/hbws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "天津卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/tjws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "重庆卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/cqws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "辽宁卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "黑龙江卫视",
+   "url": "http://107.150.60.122/live/hljwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "卫视",
+   "name": "吉林卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "卫视",
+   "name": "河北卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "卫视",
+   "name": "江西卫视",
+   "url": "http://173.208.212.130:8181/1080p/jxwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "贵州卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "云南卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/ynws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "广西卫视",
+   "url": "http://173.208.212.130:8181/1080p/gxwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "东南卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/dnws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "山西卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/sxwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "甘肃卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/gsws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "青海卫视",
+   "url": "http://192.151.150.154/live/qhws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "宁夏卫视",
+   "url": "http://192.151.150.154/live/nxws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "内蒙古卫视",
+   "url": "http://192.151.150.154/live/nmgws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "新疆卫视",
+   "url": "http://192.151.150.154/live/xjws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "西藏卫视",
+   "url": "http://192.151.150.154/live/xzws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "海南卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/lyws.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "延边卫视",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "现有精选 iptv-cn-tw.m3u"
+  },
+  {
+   "group": "卫视",
+   "name": "厦门卫视",
+   "url": "http://sagrad.org:8181/3m1080p/xmws.m3u8",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "卫视",
+   "name": "三沙卫视",
+   "url": "https://iptv.catvod.com/catvod.php?id=ssws",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西卫视",
+   "url": "http://173.208.212.130:8181/1080p/snwshd.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西卫视·备选",
+   "url": "http://101.35.240.114:88/live.php?id=陕西卫视",
+   "status": "实测通过(备选)",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西新闻资讯（本机未通·待联通验证）",
+   "url": "http://112.46.105.20:8009/hls/18/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西都市青春（本机未通·待联通验证）",
+   "url": "http://112.46.105.20:8009/hls/19/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西公共（本机未通·待联通验证）",
+   "url": "http://ls.qingting.fm/live/1222.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西生活（本机未通·待联通验证）",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226359/1.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西体育休闲（本机未通·待联通验证）",
+   "url": "https://mgtv.ottiptv.cc/migu/956909356.m3u8?migutoken=2cd1b3120e6a6d3cec136ca61cb23c24512860d4956d391b8c7d8a1fce58c3fa549930217eede8887c05f73eb24ac9692be10bdd06557f58130ff6717e37e1b6ba38adfacf8e74298fe1d4f48c",
+   "status": "本机未通",
+   "res": "",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西西部电影（本机未通·待联通验证）",
+   "url": "http://112.46.105.20:8009/hls/62/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西秦腔（本机未通·待联通验证）",
+   "url": "http://112.46.105.20:8009/hls/22/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西农林卫视",
+   "url": "http://173.208.212.130:8181/1080p/snnl.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西银龄（本机未通·待联通验证）",
+   "url": "http://112.46.105.20:8009/hls/20/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安新闻综合（本机未通·待联通验证）",
+   "url": "http://stream2.xiancity.cn/xatv1/playlist.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安都市（本机未通·待联通验证）",
+   "url": "http://stream2.xiancity.cn/xatv2/playlist.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安丝路频道（本机未通·待联通验证）",
+   "url": "http://39.134.18.65/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226370/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安文化影视（本机未通·待联通验证）",
+   "url": "http://39.134.18.65/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226369/index.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安健康（本机未通·待联通验证）",
+   "url": "http://stream2.xiancity.cn/xatv5/sd/live.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安白鸽都市（本机未通·待联通验证）",
+   "url": "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226367/1.m3u8",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv iptv"
+  },
+  {
+   "group": "陕西西安",
+   "name": "西安教育台（本机未通·待联通验证）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303037317C7C7C7C687474707C74735B2F63686E5D5B74735D315B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "港台",
+   "name": "凤凰卫视中文台",
+   "url": "http://101.35.240.114:88/phenix.php?id=fhzw",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "港台",
+   "name": "凤凰卫视中文台·备选",
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
+   "status": "实测通过(备选)",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "港台",
+   "name": "凤凰卫视资讯台",
+   "url": "http://101.35.240.114:88/phenix.php?id=fhzx",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV APTV专享"
+  },
+  {
+   "group": "港台",
+   "name": "凤凰卫视资讯台·备选",
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
+   "status": "实测通过(备选)",
+   "res": "1280x720",
+   "src": "271611347/iptv-merged"
+  },
+  {
+   "group": "港台",
+   "name": "凤凰卫视香港台",
+   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "suxuang/myIPTV ipv4"
+  },
+  {
+   "group": "港台",
+   "name": "台视",
+   "url": "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "Metruee/IPTV4self"
+  },
+  {
+   "group": "央视",
+   "name": "CCTV1综合·陕西联通备选（本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3531357C317C383030307CE4B8ADE5A4AEE4B880E5A5977C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西卫视·陕西联通备选（本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303030337C3532367C317C383030307CE99995E8A5BFE58DABE8A7867C687474707C74735B2F63686E5D5B74735D307C687474705B2F74735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西1套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303235357C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西2套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236327C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西3套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236337C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西4套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236347C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西5套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236357C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西6套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236367C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西7套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236377C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "陕西西安",
+   "name": "陕西8套（陕西联通·本机未通）",
+   "url": "http://shanxiunicom.livestr.wasu.tv/5B63686E5D575330303030303031367C3130303236387C7C7C7C687474707C74735B2F63686E5D5B74735D305B2F74735D5B7375735D315B2F7375735DVSDNSOOONERCOM00",
+   "status": "本机未通·陕西联通源",
+   "res": "",
+   "src": "zuohuadong/shaanxiunicom-iptv 陕西联通"
+  },
+  {
+   "group": "影视轮播",
+   "name": "周星驰电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11342412",
+   "status": "实测通过",
+   "res": "2592x1080",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "成龙电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11342386",
+   "status": "实测通过",
+   "res": "1280x544",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "李连杰电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11342390",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "林正英电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11342421",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "功夫电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11352941",
+   "status": "实测通过",
+   "res": "1472x628",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "武侠电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11342427",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "枪战电影",
+   "url": "https://lunbo.ottiptv.cc/huya/21059579",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "沈腾电影",
+   "url": "https://lunbo.ottiptv.cc/huya/11601968",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "古天乐电影",
+   "url": "https://lunbo.ottiptv.cc/huya/29982675",
+   "status": "实测通过",
+   "res": "1280x720",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "倚天屠龙记",
+   "url": "https://lunbo.ottiptv.cc/huya/23734246",
+   "status": "实测通过",
+   "res": "640x480",
+   "src": "虎牙/YY轮播 lunbo.ottiptv.cc（房间号源自现有精选）"
+  },
+  {
+   "group": "影视轮播",
+   "name": "爽儿影视轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/31275822",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  },
+  {
+   "group": "影视轮播",
+   "name": "静静影视轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/30712558",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  },
+  {
+   "group": "影视轮播",
+   "name": "天天影社轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/29808803",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  },
+  {
+   "group": "影视轮播",
+   "name": "花花影院轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/29863394",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  },
+  {
+   "group": "影视轮播",
+   "name": "虎牙八点档轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/880261",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  },
+  {
+   "group": "影视轮播",
+   "name": "小雪影视轮播",
+   "url": "https://lunbo.ottiptv.cc/huya/31416048",
+   "status": "实测通过",
+   "res": "1920x1080",
+   "src": "peterHchina/iptv 虎牙一起看"
+  }
+ ]
+}
